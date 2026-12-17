@@ -1,0 +1,8 @@
+ git branch -a
+  bug-fix-revert
+  bug-fix-typo
+
+git branch -vv
+  bug-fix-revert 8ed05ca [origin/bug-fix-revert] Revert "Fix simple interest formula typo"
+  bug-fix-typo   f008222 [origin/bug-fix-typo] Fix simple interest formula typo
+* main           5d7ec71 [origin/main] Add bug fix revert PR verification
